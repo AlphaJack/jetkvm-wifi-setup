@@ -15,6 +15,7 @@ const ENDPOINTS: Record<string, string> = {
   ff51: "prov-session",
   ff52: "prov-config",
   ff53: "proto-ver",
+  ff54: "jetkvm-saved",
 };
 const STATUS = [
   "Success",
